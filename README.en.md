@@ -21,6 +21,13 @@ The archive also contains historical development artifacts, reports and notes. S
 - Review authorization, dependencies and data effects before using business or system-integration code. Do not copy unreviewed historical code into production.
 - No SAP system was accessed, no business code was executed and no archived content was edited in this documentation pass.
 
+## Choose and read an example
+
+To understand ABAP output formatting, start with [colorOfWrite.abap](MOVE_FROM_DEV/colorOfWrite.abap). It defines a report and illustrates heading colors and inverted formatting with FORMAT COLOR and WRITE. Determine whether the snippet is a standalone report, then create your own temporary exercise in an authorized SAP sandbox using invented text. Do not copy business objects.
+
+For date selection, review the different function examples in [calendar.abap](MOVE_FROM_DEV/calendar.abap). These are historical alternatives, not one complete program ready for import. If a data-dictionary type, function, or compatible syntax is unavailable, record the missing dependency rather than reconstructing a real business integration. The repository provides neither a universal installer nor a migration tool.
+
 ## License
 
 [WTFPL v2](LICENSE). The original README's license motto was “You just DO WHAT YOU WANT TO !!!”. Third-party rights, system data and other restrictions must still be considered separately.
+
